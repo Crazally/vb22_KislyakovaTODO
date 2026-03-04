@@ -1,0 +1,186 @@
+body {
+    background: rgb(89, 144, 228);
+    height: 100vh; 
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Arial', sans-serif; 
+}
+h1 {
+    color: whitesmoke;
+    font-size: 60px;
+    margin-bottom: 30px; 
+}
+.block {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    flex-direction: column;
+    max-width: 600px;
+    width: 90%; 
+    word-break: break-all;
+    background-color: rgba(255, 255, 255, 0.1); 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3); 
+}
+.task-input-container {
+    display: flex;
+    gap: 10px; 
+    margin-bottom: 20px;
+}
+.task-input {
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 5px;
+    color: white;
+    padding: 10px 15px; 
+    flex-grow: 1; 
+    font-size: 16px; 
+}
+.task-input::placeholder {
+    color: rgba(255, 255, 255, 0.7); 
+}
+button {
+    padding: 10px 15px; 
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+    transition: all 0.3s ease; 
+    cursor: pointer;
+    min-width: 90px; 
+    font-size: 16px;
+}
+button:hover {
+    background-color: white;
+    color: rgb(89, 144, 228);
+}
+.controls {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px; 
+}
+.select-all {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: white;
+}
+.select-all input[type="checkbox"] {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
+.select-all label {
+    cursor: pointer;
+}
+.tasks-clear {
+    background-color: rgba(255, 0, 0, 0.3);
+    border-color: red;
+}
+.tasks-clear:hover {
+    background-color: red;
+    color: white;
+}
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 10px;
+}
+.tab {
+    background-color: transparent;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.tab.active {
+    background-color: white;
+    color: rgb(89, 144, 228);
+    font-weight: bold;
+}
+.tab-counter {
+    font-size: 0.8em; 
+    opacity: 0.7;
+}
+.task-list {
+    padding: 0;
+    margin: 0;
+}
+.task-item { 
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1); 
+    transition: background-color 0.3s ease;
+}
+.task-item.completed { 
+    text-decoration: line-through;
+    opacity: 0.6;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+.task-item input[type="checkbox"] {
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0; 
+}
+.task-text {
+    flex-grow: 1; 
+    font-size: 16px;
+}
+.task-item .task-delete-button { 
+    background-color: transparent;
+    color: red;
+    border-color: red;
+    font-size: 12px; 
+    padding: 2px 5px;
+    min-width: 50px;
+}
+.task-item .task-delete-button:hover {
+    background-color: red;
+    color: white;
+}
+
+.pages-list {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 5px;
+}
+.page-button {
+    padding: 8px 12px; /* Увеличены отступы */
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    min-width: 30px;
+    text-align: center;
+    font-size: 16px;
+}
+.page-button:hover {
+    background-color: white;
+    color: rgb(89, 144, 228);
+}
+/* Стиль для активной страницы */
+.page-button.active {
+    background-color: white;
+    color: rgb(89, 144, 228);
+}
